@@ -26,4 +26,4 @@ En Google Colab, abrir el notebook, subir el CSV desde el panel **Archivos** y e
 
 ## Dashboard
 
-**Pendiente:** la consigna solicita un dashboard interactivo en Power BI. El trabajo se realizó en macOS, donde Power BI Desktop no dispone de una versión nativa, y no se contó con otro acceso a Power BI. Por ello, aún no se dispone del archivo `.pbix` ni de capturas; consultar las [indicaciones para completarlo](dashboard/README.md).
+**Pendiente:** la consigna solicita un dashboard interactivo en Power BI. El trabajo se realizó en macOS, donde Power BI Desktop no dispone de una versión nativa, y no se contó con otro acceso a Power BI. Por ello, aún no se dispone del archivo `.pbix` ni de capturas.
