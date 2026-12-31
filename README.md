@@ -27,8 +27,3 @@ En Google Colab, abrir el notebook, subir el CSV desde el panel **Archivos** y e
 ## Dashboard
 
 **Pendiente:** la consigna solicita un dashboard interactivo en Power BI. El trabajo se realizó en macOS, donde Power BI Desktop no dispone de una versión nativa, y no se contó con otro acceso a Power BI. Por ello, aún no se dispone del archivo `.pbix` ni de capturas; consultar las [indicaciones para completarlo](dashboard/README.md).
-
-## Fuentes
-
-- Documentación: [pandas](https://pandas.pydata.org/docs/), [Matplotlib](https://matplotlib.org/stable/contents.html) y [Seaborn](https://seaborn.pydata.org/).
-- Imágenes: gráficos elaborados para este proyecto a partir del CSV; pueden verse en el [notebook](notebooks/analisis_ventas.ipynb).
